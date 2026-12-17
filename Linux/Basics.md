@@ -59,6 +59,46 @@ Refer to [File System](Linux/FileSystem.md) for details.
     /tmp - Temporary files lie here - All files are cleared after rebbot.
 
 
+- Print current user
+
+```bash
+whoami
+```
+
+- Check System time
+
+```bash
+date
+```
+
+- Check the system uptime - since when the system is running
+
+```bash
+uptime
+```
+
+- What Distribution/Operating System is one running
+
+```bash
+cat /etc/*se
+```
+
+Generally this outputs information like the below
+
+```bash
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+VERSION_CODENAME=trixie
+DEBIAN_VERSION_FULL=13.8
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+```
+
+
 - Print Working Directory - Know where you are .
 
 Working directory is where you are right now. ideally you'd see that in the Prompt itself. To see which directory you are at use:
@@ -66,8 +106,6 @@ Working directory is where you are right now. ideally you'd see that in the Prom
 ```bash
 pwd
 ```
-
-
 
 - Change into directory
 
@@ -88,6 +126,3 @@ ls
 ls -l
 ```
 
-
-
-ex:
