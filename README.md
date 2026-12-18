@@ -19,8 +19,8 @@ The motivation for this repository is create a generic Road Map for anyone aspir
   - [Motivation:](#motivation)
   - [What is DevOps?](#what-is-devops)
   - [What does a DevOps Engineer Do?](#what-does-a-devops-engineer-do)
-  - [🗺️ Learning Map](#️-learning-map)
   - [The basics:](#the-basics)
+  - [🗺️ Learning Map](#️-learning-map)
   - [Linux](#linuxlinuxmd)
   - [Software Development Lifecycle (SDLC)](#software-development-lifecycle-sdlc)
   - [Version Control and Source Code Management ~Essential~](#version-control-and-source-code-management-essential)
@@ -66,6 +66,22 @@ To put it bluntly a DevOps Engineer has to manage computers and install software
 
 - Security: 
     Integrating Security scanning tools such as Veracode, X-Ray to ensure there are no vulnerabilities in the code or infrastructure configuration. 
+
+## The basics:
+ 
+Once you know what a DevOps engineer does, understand that if you want to become a DevOps engineer you have to be good with computers and how to manage infrastructure and software deployments in a smart and a **repeatable** way. 
+One way to differentiate - classic Operations/Sys Admin roles and DevOps Engineers is how much of the work you do it in a smart way - meaning automated and repeatable way with less scope for errors.
+This means one should be really good with command line interface (CLI)-  particularly, Linux because most software applications and automations (CI-CD for instance) run on Linux operating systems.
+
+No matter, what kind of organization you work for and what their tech stack is, You will have to write code. You don't have to be a developer - while it doesn't hurt to be a good programmer -  to become a DevOps Engineer but you don't have to be one. 
+You should understand the fundamentals of programming such as conditionals, loops, functions, variables and environment variables and exit codes etc. 
+You should also know concepts around networking, storage and Operating systems. Since, you as a DevOps Engineer are going to handle code - package and deploy onto the servers,  you need to understand the basics of programming languages for instance compiled vs interpreted, package managers and dependency management.
+
+Remember smart work - since you deal with a large number of tools and - they  return a large amount of data and you need to find a way to better parse and get meaningful data from it hence you need to be smart with command line tools such as cut, grep, sed, awk and other tools. 
+
+Smart, automated and repeatable ways - you need to know the right tool for the right task. While AI can manage all of this - it helps to understand what's going underneath. 
+
+
 
 
       
@@ -149,21 +165,6 @@ flowchart TD
     style P4 fill:#ede9fe,stroke:#7c3aed,stroke-width:2px
     style P5 fill:#fee2e2,stroke:#dc2626,stroke-width:2px
 ```
-
-
-## The basics:
- 
-Once you know what a DevOps engineer does, understand that if you want to become a DevOps engineer you have to be good with computers and how to manage infrastructure and software deployments in a smart and a **repeatable** way. 
-One way to differentiate - classic Operations/Sys Admin roles and DevOps Engineers is how much of the work you do it in a smart way - meaning automated and repeatable way with less scope for errors.
-This means one should be really good with command line interface (CLI)-  particularly, Linux because most software applications and automations (CI-CD for instance) run on Linux operating systems.
-
-No matter, what kind of organization you work for and what their tech stack is, You will have to write code. You don't have to be a developer - while it doesn't hurt to be a good programmer -  to become a DevOps Engineer but you don't have to be one. 
-You should understand the fundamentals of programming such as conditionals, loops, functions, variables and environment variables and exit codes etc. 
-You should also know concepts around networking, storage and Operating systems. Since, you as a DevOps Engineer are going to handle code - package and deploy onto the servers,  you need to understand the basics of programming languages for instance compiled vs interpreted, package managers and dependency management.
-
-Remember smart work - since you deal with a large number of tools and - they  return a large amount of data and you need to find a way to better parse and get meaningful data from it hence you need to be smart with command line tools such as cut, grep, sed, awk and other tools. 
-
-Smart, automated and repeatable ways - you need to know the right tool for the right task. While AI can manage all of this - it helps to understand what's going underneath. 
 
 
 
