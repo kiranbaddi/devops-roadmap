@@ -1,3 +1,8 @@
+---
+level: beginner
+tags: [publish]
+---
+
 # The very basics of Linux Operating System
 
 
