@@ -34,4 +34,5 @@ git starts tracking changes in a `repository` or `project` which is nothing but 
 
 When you start developing a project, you create a folder or in-case if you bootstrap your project with tools such as npm etc it creates a directory for you.
 
-Let's say you're working in C:\users\kiran\code\MyWebApp (Linux equivalent: /home/kiran/code/MyWebApp Mac: /Users/kiran/code/MyWebApp) and you want to track this folder with git you'd begin by getting into the directory
+Let's say you're working in mywebapp and you want to track this folder with git you'd begin by getting into the directory
+
