@@ -1,9 +1,9 @@
 ---
 level: beginner
-tags: [publish]
+tags: [published]
 ---
 
-# The very basics of Linux Operating System
+# Basics of Linux Operating System
 
 
 ## Directory Structure
