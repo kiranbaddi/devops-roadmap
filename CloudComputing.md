@@ -14,10 +14,9 @@ tags: [published, theory]
 
 
 
+### What's Pay As You Go
 
-
-### What's Pay As You Use
-
+  Unlike the traditional Servers 
   For instance You choose to use two Virtual Machines for 5 days of the week and double the capacity over the weekend then you'd pay only for 2 Virtual machines for the 5 days of the week and for 4 virtual machines for the 2 days of the week. 
 
   Some services are billed per hour, some per second as well. 
@@ -28,7 +27,8 @@ tags: [published, theory]
 > [!note]- A Brief Hisotry? 
 A long time ago, not that long time ago, people who want to start a website or a digital service would have to buy their own server, install Operating System and different software to run their programs on it. This comes with a lot of cost and maintenance overhead. Then came the Hosting services and Virtual Private Server, where you would not have to buy a server and maintain it yourself - the hosting provider rents one of his servers and give access to you by remote access tools such as SSH/RDP. You'd still have to maintain the OS and the required libraries. When Amazon decided to rent out their spare 
 
-## Cloud Compuitng Models
+<details>
+<summary><h2>Cloud Compuitng Models</h2></summary>
 
 You might have come across terms like IaaS, PaaS and SaaS.  What are these?
 
@@ -46,6 +46,8 @@ Platform-as-a-Service(PaaS): Let's say you are a developer and you just want to 
 Software-as-a-Service (SaaS): You are a specialized digital services provider for Finanacil organizations but your organization needs a platform where your employees can go through trainings and complete certifications required to do develop certain features - you don't want to create your own learning platform - then you sign up on LinkedIn Learning or Course Era - where the provider is responsible for the Hardware, software and everything . You just manage access control and in some cases host your data for instance - your own courses. If you have ever used Gmail or Gdrive that means you have used a SaaS service . 
 
 > [!note] No organization - big or small - can just follow one of the models. Modern IT Infrastructure is a combinaation of all three kinds of the models. Sometimes you can't decisively say if a Service falls under IaaS or PaaS
+
+</details>
 
 ## Core Components of Cloud
 
@@ -74,3 +76,10 @@ Every Public Cloud Provider as their own set of services and there are slight di
 ### Azure
 
 ### Google Cloud 
+
+
+
+<details>
+<summary><b> Where to Start </b></summary>
+
+</details>

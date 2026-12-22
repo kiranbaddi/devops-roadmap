@@ -4,7 +4,12 @@
 home: StartPage.md
 
 # Folders or files the website never reads, even with `publish: true`.
-ignore: []
+ignore: [
+  "wip",
+  "lab",          # code experiments, no docs
+  "scale-up",     # personal notes
+  "GeekShaala"    # personal notes
+] 
 
 # Sidebar. Each folder with published articles becomes a section automatically.
 # List folders here only to set their order or display name.
@@ -12,7 +17,7 @@ sections:
   - Linux
   - VersionControl: Version Control
   - containers: Containers & Kubernetes
-  - New-App-Launch: Launching a New App
+
 
 # External links shown below the articles.
 resources:
@@ -20,3 +25,4 @@ resources:
     url: https://www.reddit.com/r/linuxupskillchallenge/
   - title: DevOps Roadmap
     url: https://roadmap.sh/devops
+ 
