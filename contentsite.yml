@@ -1,0 +1,22 @@
+# Settings for the docs website (devopsgym).
+
+# Page shown as the website's home page. It needs `publish: true`.
+home: StartPage.md
+
+# Folders or files the website never reads, even with `publish: true`.
+ignore: []
+
+# Sidebar. Each folder with published articles becomes a section automatically.
+# List folders here only to set their order or display name.
+sections:
+  - Linux
+  - VersionControl: Version Control
+  - containers: Containers & Kubernetes
+  - New-App-Launch: Launching a New App
+
+# External links shown below the articles.
+resources:
+  - title: Linux Upskill Challenge
+    url: https://www.reddit.com/r/linuxupskillchallenge/
+  - title: DevOps Roadmap
+    url: https://roadmap.sh/devops

@@ -145,33 +145,3 @@ flowchart TD
     style P4 fill:#ede9fe,stroke:#7c3aed,stroke-width:2px
     style P5 fill:#fee2e2,stroke:#dc2626,stroke-width:2px
 ```
-
-
-
-## [Linux](./Linux.md)
-
-## Software Development Lifecycle (SDLC) 
-
-## Version Control and Source Code Management ~Essential~
-
-## [Networking](./Networking.md)
-
-  
-## [Cloud Computing](./CloudComputing.md)
-
-
-## Containers & Kubernetes
-
-## Continuous Integration & Continuous Deployment [CI-CD]
-
-## Continuous Testing
-
-## Security Scanning
-
-
-
-## Resources & References
-
-- [Linux Upskill Sub Reddit](https://www.reddit.com/r/linuxupskillchallenge/)
-- [DevOps Roadmap](https://roadmap.sh/devops)
-
