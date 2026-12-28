@@ -74,17 +74,23 @@ So, how many distros are there ? No one realy knows - Look at the below picture 
 > Fun fact : There are distros named "Hannah Montana" and  "Satanic Edition"  🦹 
 
 
-Do I have to know about all the distributions ? Not really? 
+> [!note]- Linux != Unix
+Unix and Linux share a common history and have a lot of commonalities like file structure and a lot of tools(commands) work on both the systems but both are different. Unix has a lot of  
 
-Linux distros can be divided into three of four major groups based on the Package Manager they use
 
-Debian based distros: uses the `apt` (dpkg) package manager
+Do I have to know about all the distributions ? Not really?  
+Linux distros can be divided into three or four major groups based. Each of them have their distinct features but the key differentiating factor is the Package Manager they use.
 
-Fedora based: Fedora is the upstream source for RHEL uses `dnf` (rpm) Package Manager
+You are most likely to find the one or two of the below distros used in Enterprise IT. 
 
-Slackware based
+- Debian and Ubuntu:  uses the `apt` (dpkg) package manager 
+  
+- RHEL: uses `dnf` (rpm) Package Manager. Fedora is the upstream.
 
-Suse
+- Suse: Uses `Yast` as the pacakge manager. German based company Suse maintains it. There's a commercial version and a free version - if you'd like to learn.
 
-Arch based 
+- Alpine: uses `apk` package manager. Mostly used in containers to minimize the size of the containers. 
 
+
+
+You'd also hear about `busybox` as a Base Container image. Though technically it's not a Linux distro it's a very stripped down version of Linux and is used to build containers.
